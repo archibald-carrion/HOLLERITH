@@ -1,0 +1,18 @@
+# Course documents
+*.docx
+
+# Player data: save files and your own puzzle code (spoilers!)
+# The game recreates these folders when needed; .keep files keep them in the repo.
+saves/*
+!saves/.keep
+decks/*
+!decks/.keep
+solutions/*
+!solutions/.keep
+
+# Editor / OS clutter
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
